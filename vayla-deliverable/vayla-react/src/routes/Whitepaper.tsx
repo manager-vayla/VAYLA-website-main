@@ -8,7 +8,7 @@ const TOC = [
   { id: 'features', label: 'Core features' },
   { id: 'token', label: 'Token facts' },
   { id: 'allocation', label: 'Token allocation' },
-  { id: 'roadmap', label: 'Roadmap 2026–2027' },
+  { id: 'roadmap', label: 'Roadmap 2026 to 2027' },
   { id: 'team', label: 'Team' },
   { id: 'risk', label: 'Risk notice' },
 ];
@@ -124,7 +124,7 @@ export function Whitepaper() {
           </section>
 
           <section className="wp-chapter" id="roadmap">
-            <div className="num">Roadmap 2026–2027</div>
+            <div className="num">Roadmap 2026 to 2027</div>
             <h2>Roadmap subject to <em>change.</em></h2>
             <ul>
               {VAYLA_FACTS.roadmap.map(phase => (

@@ -38,10 +38,17 @@ async function inspect(route, viewport) {
   page.on('requestfailed', request => failedRequests.push(`${request.method()} ${request.url()}`));
 
   try {
+    await page.route('https://api.coingecko.com/api/v3/simple/price?*', route => route.fulfill({
+      headers: { 'access-control-allow-origin': '*' },
+      json: { vayla: { usd: 0.04567, last_updated_at: Math.floor(Date.now() / 1000) } },
+    }));
     await page.setViewportSize(viewport);
     const response = await page.goto(`${BASE_URL}${route}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
     await new Promise(resolve => setTimeout(resolve, 900));
 
+    if (route === '/token') {
+      await page.waitForFunction(() => document.querySelector('.token-hero__pricecard')?.textContent.includes('$0.04567'));
+    }
     const status = response ? response.status() : 0;
     if (status === 200) pass(`${route} ${viewport.width}px HTTP 200`);
     else fail(`${route} ${viewport.width}px HTTP ${status}`);
