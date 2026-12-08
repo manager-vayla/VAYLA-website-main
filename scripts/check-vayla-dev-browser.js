@@ -38,16 +38,13 @@ async function inspect(route, viewport) {
   page.on('requestfailed', request => failedRequests.push(`${request.method()} ${request.url()}`));
 
   try {
-    await page.route('https://api.coingecko.com/api/v3/simple/price?*', route => route.fulfill({
-      headers: { 'access-control-allow-origin': '*' },
-      json: { vayla: { usd: 0.04567, last_updated_at: Math.floor(Date.now() / 1000) } },
-    }));
+    await page.route('https://api.coingecko.com/**', route => route.abort());
     await page.setViewportSize(viewport);
     const response = await page.goto(`${BASE_URL}${route}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
     await new Promise(resolve => setTimeout(resolve, 900));
 
-    if (route === '/token') {
-      await page.waitForFunction(() => document.querySelector('.token-hero__pricecard')?.textContent.includes('$0.04567'));
+    if (route === '/token' && !(await page.textContent('.token-hero__pricecard'))?.includes('Quote unavailable')) {
+      fail(`${route} missing the unavailable price state when CoinGecko is blocked`);
     }
     const status = response ? response.status() : 0;
     if (status === 200) pass(`${route} ${viewport.width}px HTTP 200`);
@@ -104,6 +101,7 @@ async function inspect(route, viewport) {
     const criticalFailedRequests = failedRequests.filter(request => {
       const [method, url] = request.split(' ', 2);
       return method !== 'HEAD'
+        && !url.startsWith('https://api.coingecko.com/')
         && !url.includes('__next.')
         && !url.includes('google-analytics.com')
         && !url.includes('clarity.ms');
