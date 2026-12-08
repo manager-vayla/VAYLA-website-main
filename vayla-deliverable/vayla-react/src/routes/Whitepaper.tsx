@@ -8,7 +8,7 @@ const TOC = [
   { id: 'features', label: 'Core features' },
   { id: 'token', label: 'Token facts' },
   { id: 'allocation', label: 'Token allocation' },
-  { id: 'roadmap', label: 'Roadmap 2026' },
+  { id: 'roadmap', label: 'Roadmap 2026–2027' },
   { id: 'team', label: 'Team' },
   { id: 'risk', label: 'Risk notice' },
 ];
@@ -34,20 +34,20 @@ export function Whitepaper() {
       <section className="wp-hero">
         <div className="wp-wrap">
           <div className="wp-meta">
-            <span className="v">OFFICIAL WHITEPAPER</span>
+            <span className="v">WHITEPAPER DRAFT</span>
             <span className="sep">|</span>
             <span>{VAYLA_FACTS.whitepaperVersion}</span>
             <span className="sep">|</span>
             <span>Updated {VAYLA_FACTS.whitepaperUpdated}</span>
             <span className="sep">|</span>
-            <span>PDF currently published: 15 pages</span>
+            <span>PDF, {VAYLA_FACTS.whitepaperPages} pages</span>
           </div>
-          <h1 className="wp-title">Global music fandom, <em>on-chain.</em></h1>
+          <h1 className="wp-title">Global Fan <em>Participation Network.</em></h1>
           <p className="wp-deck">
-            The official v3.8 whitepaper describes {VAYLA_FACTS.arenaName} as a Beta Web3 fandom platform where global music fans participate in creator support, voting and creation, with participation-based rewards.
+            The Global Entertainment Edition describes {VAYLA_FACTS.arenaName}'s music and creator programs and its plans for wider fan participation across entertainment.
           </p>
           <div className="wp-cta-row">
-            <a href={VAYLA_EXTERNAL.whitepaper} target="_blank" rel="noopener noreferrer" className="btn btn-mint">Open official PDF</a>
+            <a href={VAYLA_EXTERNAL.whitepaper} target="_blank" rel="noopener noreferrer" className="btn btn-mint">Open draft PDF</a>
             <a href={VAYLA_EXTERNAL.whitepaperRepository} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">View source repository</a>
           </div>
         </div>
@@ -70,22 +70,24 @@ export function Whitepaper() {
         <article className="wp-content">
           <section className="wp-chapter" id="abstract">
             <div className="num">Executive summary</div>
-            <h2>A participation platform for <em>global music fandom.</em></h2>
+            <h2>From music and creators to <em>wider entertainment.</em></h2>
             <p>
-              VAYLA is designed to give AI creators, independent musicians and artists from underserved markets an opportunity to be discovered by a global audience. {VAYLA_FACTS.arenaName} is the official platform through which users participate, support creators, vote and create.
+              VAYLA Arena starts with music, AI-assisted creators and independent artists. The draft outlines how the platform could extend fan participation to eligible broadcasts, concerts, festivals and other entertainment programs.
             </p>
             <p>
-              The v3.8 document describes the Beta as an initial live operational stage where real users, real assets and real on-chain records can be generated and validated. Features and schedules may change as the platform develops.
+              The v4.0 document describes the Beta as an initial live operational stage where real users, real assets and real on-chain records can be generated and validated. Features and schedules may change as the platform develops.
             </p>
           </section>
 
           <section className="wp-chapter" id="features">
             <div className="num">Core features</div>
-            <h2>Three participation loops. <em>One Arena.</em></h2>
+            <h2>Fan support, discovery <em>and creation.</em></h2>
             <div className="wp-grid">
-              <FactCard title="VAYLA Boost" text="A fan participation feature for supporting content, creators and events using USDT. The v3.8 whitepaper describes a 1.5% base fee paid in VAYLA, with fee allocation to operating funds and a reward pool." />
-              <FactCard title="On-chain V Chart" text="A prediction voting system based on selected global music chart data. Correct predictions may receive NFT rewards; chart data is provided for informational purposes." />
+              <FactCard title="VAYLA Boost" text="Fans can support artists, content and eligible events through campaigns. The draft describes a proposed 1.5% fee payable in VAYLA, subject to approved terms and legal review." />
+              <FactCard title="VAYLA Discovery" text="AI-assisted creators, independent musicians and emerging artists can submit eligible work for community discovery under campaign rules." />
               <FactCard title="Create & Earn" text="Campaign-based content creation where users and artists submit works, community voting selects leading entries and rewards are distributed according to campaign rules." />
+              <FactCard title="NFT Membership" text="NFTs record participation and may provide non-monetary fan benefits under applicable rules." />
+              <FactCard title="VAYLA Beats" text="A complementary initiative exploring music content, digital performances and artist collaborations." />
             </div>
             <p>
               Rewards, NFTs and membership benefits are described as platform participation features. They do not represent investment returns, equity interests, dividend rights or debt claims.
@@ -96,19 +98,19 @@ export function Whitepaper() {
             <div className="num">Token facts</div>
             <h2>VAYLA is a <em>utility token.</em></h2>
             <p>
-              The official v3.8 document describes VAYLA as the utility asset connecting participation, platform fees, rewards, NFTs and membership benefits across {VAYLA_FACTS.arenaName}.
+              The v4.0 draft describes VAYLA as the utility asset connecting participation, platform fees, rewards, NFTs and membership benefits across {VAYLA_FACTS.arenaName}.
             </p>
             <div className="wp-grid">
               <div className="cell"><div className="lbl">Token</div><strong>{VAYLA_FACTS.tokenSymbol}</strong><p>Utility token for platform participation and ecosystem functions.</p></div>
               <div className="cell"><div className="lbl">Network</div><strong>{VAYLA_FACTS.network}</strong><p>{VAYLA_FACTS.tokenStandard} token standard.</p></div>
-              <div className="cell"><div className="lbl">Total supply</div><strong>3,000,000,000</strong><p>Hard cap stated in the official v3.8 whitepaper.</p></div>
+              <div className="cell"><div className="lbl">Total supply</div><strong>3,000,000,000</strong><p>Total supply stated in the v4.0 draft.</p></div>
               <div className="cell"><div className="lbl">Contract</div><strong className="break-anywhere">{VAYLA_FACTS.contractAddress}</strong><p><a href={VAYLA_EXTERNAL.bscscanToken} target="_blank" rel="noopener noreferrer">Verify on BscScan</a></p></div>
             </div>
           </section>
 
           <section className="wp-chapter" id="allocation">
             <div className="num">Token allocation</div>
-            <h2>Allocation published in <em>v3.8.</em></h2>
+            <h2>Allocation published in <em>v4.0.</em></h2>
             <table className="wp-table">
               <thead><tr><th>Category</th><th>Percentage</th></tr></thead>
               <tbody>
@@ -122,13 +124,12 @@ export function Whitepaper() {
           </section>
 
           <section className="wp-chapter" id="roadmap">
-            <div className="num">Roadmap 2026</div>
+            <div className="num">Roadmap 2026–2027</div>
             <h2>Roadmap subject to <em>change.</em></h2>
             <ul>
-              <li><strong>Q1:</strong> Global foundation, Arena Beta infrastructure, analytics dashboard and public onboarding.</li>
-              <li><strong>Q2:</strong> Arena Beta launch, VAYLA Boost expansion, Create & Earn campaign system and AI Marketing Assistant Beta.</li>
-              <li><strong>Q3:</strong> Online music festivals, NFT membership expansion, enhanced token utility and community voting/rewards.</li>
-              <li><strong>Q4:</strong> Performance analytics, B2B sponsorship/brand partnership solutions, scalable API preparation and 2027 expansion planning.</li>
+              {VAYLA_FACTS.roadmap.map(phase => (
+                <li key={phase.stage}><strong>{phase.stage}.</strong> {phase.desc} {phase.items.join('. ')}.</li>
+              ))}
             </ul>
           </section>
 
@@ -156,7 +157,7 @@ export function Whitepaper() {
             <p>
               Digital assets and blockchain systems involve volatility, technical, operational, cybersecurity and regulatory risks. Availability, features, token utilities, schedules and policies may change. Participants are responsible for reviewing applicable laws and the latest official disclosures.
             </p>
-            <p className="wp-source-note">Source: <a href={VAYLA_EXTERNAL.whitepaper} target="_blank" rel="noopener noreferrer">(EN) VAYLA WHITEPAPER v3.8</a></p>
+            <p className="wp-source-note">Source: <a href={VAYLA_EXTERNAL.whitepaper} target="_blank" rel="noopener noreferrer">(EN) VAYLA WHITEPAPER v4.0</a></p>
           </section>
         </article>
       </div>

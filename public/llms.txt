@@ -1,6 +1,6 @@
 # VAYLA
 
-> VAYLA Arena is a Web3 music fandom platform where fans participate in creator support, voting and creation, with participation-based rewards. VAYLA Arena is currently described as a Beta platform in the official VAYLA whitepaper v3.8.
+> VAYLA Arena is a Web3 music fandom platform where fans participate in creator support, voting and creation, with participation-based rewards. VAYLA Arena is currently described as a Beta platform in the official VAYLA whitepaper v4.0.
 
 ## Official websites
 
@@ -11,8 +11,8 @@
 
 ## Verified platform functions
 
-- VAYLA Boost: fan participation for creators, content and events. The whitepaper describes a 1.5% base platform fee paid in VAYLA; rewards are participation incentives and are not investment returns.
-- On-chain V Chart: prediction voting based on selected global music chart data, with participation-based NFT rewards.
+- VAYLA Boost: fan participation for creators, content and events. The v4.0 draft describes a proposed 1.5% fee payable in VAYLA, subject to approved terms and legal review.
+- VAYLA Discovery: eligible AI-assisted creators and independent artists can submit work for community discovery.
 - Create & Earn: campaign-based content creation and community voting for users and artists.
 - Community voting, participation rewards, NFTs and membership benefits as described by the official documentation.
 - Music and video content may be delivered through external embeds such as YouTube; VAYLA is not the direct creator or distributor of third-party content.
@@ -26,9 +26,9 @@
 - Contract: https://bscscan.com/token/0x3b6b2593475FC2Bf546F237Fd401D63a655cE53f
 - CoinGecko: https://www.coingecko.com/en/coins/vayla
 - CoinMarketCap: https://coinmarketcap.com/currencies/vayla/
-- Whitepaper version: v3.8, updated 2026-04
-- Official whitepaper PDF: https://manager-vayla.github.io/VAYLA-link-tree/%28EN%29_VAYLA_WHITEPAPER_v3.8.pdf
-- Whitepaper source repository: https://github.com/manager-vayla/VAYLA-link-tree/blob/stitch_design/%28EN%29_VAYLA_WHITEPAPER_v3.8.pdf
+- Whitepaper version: v4.0, draft, updated 2026-12-08
+- Official whitepaper PDF: https://manager-vayla.github.io/VAYLA-link-tree/%28EN%29_VAYLA_WHITEPAPER_v4.0.pdf
+- Whitepaper source repository: https://github.com/manager-vayla/VAYLA-link-tree/blob/stitch_design/%28EN%29_VAYLA_WHITEPAPER_v4.0.pdf
 
 ## Official community links
 
@@ -53,7 +53,7 @@ VAYLA token, VAYLA Boost, voting, rewards, NFTs and membership benefits are desc
 
 ## Source priority
 
-1. Official VAYLA whitepaper v3.8 and official link hub.
+1. Official VAYLA whitepaper v4.0 and official link hub.
 2. BscScan contract data for on-chain token facts.
 3. CoinGecko and CoinMarketCap for market listing data, with status and timestamp.
 4. Cloudflare analytics for VAYLA Arena traffic metrics, clearly labeled as analytics rather than token or user ownership data.

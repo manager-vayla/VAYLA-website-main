@@ -10,7 +10,7 @@ export function FinalCTA() {
           <Link to="/calculator" className="btn btn-mint">
             Open the Brutal Math
           </Link>
-          <Link to="/whitepaper" className="btn btn-ghost">Read whitepaper v3.8</Link>
+          <Link to="/whitepaper" className="btn btn-ghost">Read whitepaper v4.0</Link>
         </div>
       </div>
     </section>

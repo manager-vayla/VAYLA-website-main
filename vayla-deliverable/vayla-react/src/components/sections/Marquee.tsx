@@ -32,8 +32,8 @@ export function MarqueeTwo() {
   return (
     <div className="marquee reverse">
       <div className="marquee-track">
-        <MarqueeSet><span>VAYLA ARENA</span><span><em>community</em> discovery.</span><span>WHITEPAPER v3.8</span><span>BNB Smart Chain / BEP-20</span></MarqueeSet>
-        <MarqueeSet><span>VAYLA ARENA</span><span><em>community</em> discovery.</span><span>WHITEPAPER v3.8</span><span>BNB Smart Chain / BEP-20</span></MarqueeSet>
+        <MarqueeSet><span>VAYLA ARENA</span><span><em>community</em> discovery.</span><span>WHITEPAPER v4.0</span><span>BNB Smart Chain / BEP-20</span></MarqueeSet>
+        <MarqueeSet><span>VAYLA ARENA</span><span><em>community</em> discovery.</span><span>WHITEPAPER v4.0</span><span>BNB Smart Chain / BEP-20</span></MarqueeSet>
       </div>
     </div>
   );

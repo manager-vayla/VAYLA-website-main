@@ -19,7 +19,7 @@ export function Token() {
           <span className="section-eyebrow">Token utility</span>
           <h2 className="section-title">$VAYLA <em>allocation.</em></h2>
           <p className="section-deck">
-            3B total supply on BNB Smart Chain using the BEP-20 standard. The allocation below follows the official v3.8 whitepaper. <em>Hover any slice or row to inspect.</em>
+            3B total supply on BNB Smart Chain using the BEP-20 standard. The allocation below follows the official v4.0 whitepaper. <em>Hover any slice or row to inspect.</em>
           </p>
         </div>
 
@@ -38,7 +38,7 @@ export function Token() {
               <div className="token-tooltip">
                 <div className="token-tooltip-bar" style={{ background: active.color }} />
                 <div className="token-tooltip-head"><strong>{active.label}</strong><span className="pct">{active.percentage}%</span></div>
-                <p>Allocation published in the official VAYLA whitepaper v3.8.</p>
+                <p>Allocation published in the official VAYLA whitepaper v4.0.</p>
                 <div className="token-tooltip-meta"><span>{active.percentage}% of total supply</span><span>{active.tokens}M tokens</span></div>
               </div>
             )}
@@ -56,7 +56,7 @@ export function Token() {
                 onBlur={() => setActiveIndex(null)}
               >
                 <span className="swatch" style={{ background: item.color }} />
-                <span className="name">{item.label} <span>v3.8 allocation</span></span>
+                <span className="name">{item.label} <span>v4.0 allocation</span></span>
                 <span className="pct" style={{ color: item.color }}>{item.percentage}%</span>
               </button>
             ))}

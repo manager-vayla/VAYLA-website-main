@@ -360,7 +360,7 @@ const DOCS: Record<string, LegalDoc> = {
         'Some future or campaign-specific features may include conditions or time windows. Any such conditions must be shown before participation and may change.',
       ]},
       { h: '4. Platform Fees', body: [
-        'Fees are feature-specific. The official v3.8 whitepaper describes a 1.5% base VAYLA Boost fee paid in VAYLA; do not infer that this applies to every platform action.',
+        'Fees are feature-specific. The v4.0 draft describes a proposed 1.5% VAYLA Boost fee payable in VAYLA, subject to approved terms and legal review.',
       ]},
       { h: '5. Mistaken Transfers', body: [
         'Do not send tokens or funds to an address supplied by this public preview. If a future official flow is introduced, verify the domain, network, contract, and transaction details before signing.',

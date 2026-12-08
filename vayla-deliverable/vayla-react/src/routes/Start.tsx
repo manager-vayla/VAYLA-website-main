@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom';
 import { VAYLA_EXTERNAL } from '@/lib/externalLinks';
 
 const FAQS = [
-  ['What is VAYLA Arena?', 'VAYLA Arena is the Beta platform described in the official v3.8 whitepaper. It organizes music fandom participation, creator support, voting and creation.'],
-  ['What is VAYLA Boost?', 'VAYLA Boost is a fan participation feature for supporting content, creators and events. The v3.8 whitepaper describes a base fee of 1.5% paid in VAYLA and states that rewards are participation incentives, not investment returns.'],
+  ['What is VAYLA Arena?', 'VAYLA Arena is the Beta platform described in the official v4.0 whitepaper. It organizes music fandom participation, creator support, voting and creation.'],
+  ['What is VAYLA Boost?', 'VAYLA Boost is a fan participation feature for supporting content, creators and events. The v4.0 draft describes a proposed 1.5% fee payable in VAYLA, subject to approved terms and legal review.'],
   ['What is On-chain V Chart?', 'It is a participation and prediction voting system based on selected global music chart data. The whitepaper describes NFT rewards for correct predictions, subject to campaign rules.'],
   ['What is Create & Earn?', 'It is a campaign-based creation flow where users and artists submit content, the community votes and rewards are distributed according to the relevant campaign.'],
-  ['What network does VAYLA use?', 'The official v3.8 whitepaper identifies BNB Smart Chain and the BEP-20 standard. Verify the token contract on BscScan before interacting.'],
+  ['What network does VAYLA use?', 'The official v4.0 whitepaper identifies BNB Smart Chain and the BEP-20 standard. Verify the token contract on BscScan before interacting.'],
   ['Are rewards guaranteed?', 'No. The official documentation does not guarantee profits, dividends, interest, appreciation or principal protection. Digital assets involve technical, operational, cybersecurity and regulatory risks.'],
 ];
 
@@ -21,7 +21,7 @@ export function Start() {
           <h1 className="section-title">Understand the platform <em>before participating.</em></h1>
           <p className="section-deck">A concise guide to VAYLA Arena, its public facts and its participation features. Read the official whitepaper and legal disclosures for full context.</p>
           <div className="flex flex-wrap gap-3 mt-8">
-            <Link to="/whitepaper" className="btn btn-mint">Read whitepaper v3.8</Link>
+            <Link to="/whitepaper" className="btn btn-mint">Read whitepaper v4.0</Link>
             <a href={VAYLA_EXTERNAL.linkHub} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">Open official link hub</a>
           </div>
         </div>

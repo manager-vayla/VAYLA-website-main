@@ -1,7 +1,9 @@
 import { useEffect } from 'react';
 import { VAYLA_FACTS } from '@/lib/officialFacts';
+import { useVaylaMarket } from '@/lib/vaylaMarket';
 
 export function GlobalChrome() {
+  const market = useVaylaMarket();
   useEffect(() => {
     if (matchMedia('(pointer: coarse)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     let raf = 0;
@@ -42,10 +44,10 @@ export function GlobalChrome() {
       <div className="statusbar">
         <div className="ticker-track">
           <div className="ticker-rail">
-            <div className="ticker-set"><TickerItems /></div>
-            <div className="ticker-set" aria-hidden><TickerItems /></div>
-            <div className="ticker-set" aria-hidden><TickerItems /></div>
-            <div className="ticker-set" aria-hidden><TickerItems /></div>
+            <div className="ticker-set"><TickerItems market={market} /></div>
+            <div className="ticker-set" aria-hidden><TickerItems market={market} /></div>
+            <div className="ticker-set" aria-hidden><TickerItems market={market} /></div>
+            <div className="ticker-set" aria-hidden><TickerItems market={market} /></div>
           </div>
         </div>
         <span className="clock">VAYLA</span>
@@ -54,13 +56,13 @@ export function GlobalChrome() {
   );
 }
 
-function TickerItems() {
+function TickerItems({ market }: { market: ReturnType<typeof useVaylaMarket> }) {
   return (
     <>
       <span>$VAYLA <strong>{VAYLA_FACTS.totalSupply}</strong></span><span className="sep">/</span>
       <span>NETWORK <strong>{VAYLA_FACTS.network}</strong></span><span className="sep">/</span>
       <span>STANDARD <strong>{VAYLA_FACTS.tokenStandard}</strong></span><span className="sep">/</span>
-      <span>MARKET DATA <strong>UNAVAILABLE</strong></span><span className="sep">/</span>
+      <span>VAYLA/USD <strong>{market?.price ?? 'UNAVAILABLE'}</strong>{market && <> CoinGecko <time dateTime={market.updatedAt}>{market.updatedAt.slice(11, 16)} UTC</time></>}</span><span className="sep">/</span>
       <span>WHITEPAPER <strong>{VAYLA_FACTS.whitepaperVersion}</strong></span><span className="sep">/</span>
     </>
   );

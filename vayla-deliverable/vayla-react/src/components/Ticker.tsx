@@ -1,6 +1,6 @@
 const STATIC = [
   { k: 'Network', v: 'BNB Smart Chain', d: 'BEP-20' },
-  { k: 'Total supply', v: '3.0B VAYLA', d: 'v3.8' },
+  { k: 'Total supply', v: '3.0B VAYLA', d: 'v4.0' },
   { k: 'Market data', v: 'Unavailable', d: 'verify source' },
   { k: 'Arena', v: 'Beta', d: 'official' },
 ];

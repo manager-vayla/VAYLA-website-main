@@ -15,18 +15,36 @@ export const VAYLA_FACTS = {
   tokenSymbol: 'VAYLA',
   totalSupply: '3,000,000,000 VAYLA',
   contractAddress: '0x3b6b2593475FC2Bf546F237Fd401D63a655cE53f',
-  whitepaperVersion: 'v3.8',
-  whitepaperUpdated: '2026-04',
+  whitepaperVersion: 'v4.0',
+  whitepaperUpdated: '2026-12-08',
+  whitepaperPages: 20,
   source: {
     linkHub: 'https://manager-vayla.github.io/VAYLA-link-tree/',
     whitepaper:
-      'https://manager-vayla.github.io/VAYLA-link-tree/%28EN%29_VAYLA_WHITEPAPER_v3.8.pdf',
+      'https://manager-vayla.github.io/VAYLA-link-tree/%28EN%29_VAYLA_WHITEPAPER_v4.0.pdf',
     whitepaperRepository:
-      'https://github.com/manager-vayla/VAYLA-link-tree/blob/stitch_design/%28EN%29_VAYLA_WHITEPAPER_v3.8.pdf',
+      'https://github.com/manager-vayla/VAYLA-link-tree/blob/stitch_design/%28EN%29_VAYLA_WHITEPAPER_v4.0.pdf',
   },
+  roadmap: [
+    {
+      stage: 'December 2026',
+      desc: 'Platform readiness and fan engagement.',
+      items: ['Validate wallet and participation workflows', 'Continue VAYLA Boost design and review', 'Build fan engagement through broadcast-related programs'],
+    },
+    {
+      stage: 'First half of 2027',
+      desc: 'Expand participation and creator experiences.',
+      items: ['Expand Discovery and Create & Earn campaigns', 'Explore support for concerts and festivals', 'Improve wallet reliability and campaign reporting'],
+    },
+    {
+      stage: 'Second half of 2027',
+      desc: 'Explore wider entertainment participation and partnerships.',
+      items: ['Explore fan experiences across rights-cleared content and live events', 'Explore VAYLA Beats and immersive entertainment', 'Evaluate sponsorship, campaign tools and ecosystem integrations'],
+    },
+  ],
   features: [
     'VAYLA Boost',
-    'On-chain V Chart',
+    'VAYLA Discovery',
     'Create & Earn',
     'Community voting',
     'Participation-based rewards',

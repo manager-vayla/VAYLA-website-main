@@ -66,7 +66,7 @@ function Feature({ title, body, active, onSelect }: { title: string; body: strin
   return (
     <button type="button" className="vault-card vault-card--interactive" aria-pressed={active} onClick={onSelect}>
       <div className="vault-head">
-        <div className="vault-id"><strong>{title}</strong><span>Official v3.8 feature</span></div>
+        <div className="vault-id"><strong>{title}</strong><span>Arena feature</span></div>
         <span className="vault-status">{active ? 'Selected' : 'Explore'}</span>
       </div>
       <p className="vault-tagline">{body}</p>
